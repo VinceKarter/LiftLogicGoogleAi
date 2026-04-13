@@ -1,0 +1,5 @@
+{
+  "name": "LiftLogic",
+  "description": "A smart fitness web app that generates personalized workouts, tracks progress, and adjusts training and nutrition automatically.",
+  "requestFramePermissions": ["camera"]
+}
